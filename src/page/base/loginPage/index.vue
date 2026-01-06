@@ -43,6 +43,7 @@
         <el-button
           type="primary"
           class="login-btn"
+          @click="handleLogin"
           :loading="loading"
           >登录</el-button
         >
@@ -76,6 +77,19 @@ export default {
     handleRemember(field) {
       alert(field);
   },
+    handleLogin() {
+      this.$refs.login_form.validate((valid) => {
+        if (valid) {
+          this.loading = true;
+          setTimeout(() => {
+            this.loading = false;
+            this.$router.push({ name: "StudentHome" });
+          }, 1000);
+        } else {
+          console.log("校验失败");
+        }
+      });
+    },
   }
 }
 </script>

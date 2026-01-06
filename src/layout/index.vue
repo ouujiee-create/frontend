@@ -25,29 +25,30 @@ export default {
 </script>
 <style scoped>
 .layout {
-  height: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+  margin: 0px;
+  padding: 0px;
+    background: rgba(93, 123, 216);
+
+}
+.header {
+  flex-shrink: 0;
+  height: 100px;
   width: 100%;
   margin: 0px;
   padding: 0px;
 }
-.header {
-    position: static;
-    top: 0;
-    left: 0;
-  height: 100px;
-  width: 100%;
-  margin: 0px;
-  padding: 0px;  
-}
 .content {
-  height: calc(100% - 200px);
+  flex: 1;
   width: 100%;
   margin: 0px;
   padding: 0px;
 }
 .footer {
-      position: static;
-      bottom: 0;
+  flex-shrink: 0;
   height: 80px;
   width: 100%;
   margin: 0px;

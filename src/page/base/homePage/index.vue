@@ -66,7 +66,7 @@ export default {
 
 <style scoped>
 .home-container {
-  background: url("@/assets/system-home/beijin1.png") no-repeat center center fixed;
+  background: url("@/assets/base/system-home/beijin1.png") no-repeat center center fixed;
   background-size: cover;
   width: 100%;
   min-height: 100vh;
