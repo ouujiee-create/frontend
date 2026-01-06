@@ -1,4 +1,6 @@
-import axios from "axios"; // 导入已安装的 Axios
+import axios from "axios";
+import qs from "qs";
+
 let service = axios.create({
   //创建axios实例
   withCredentials: false, // 跨域请求时是否需要使用凭证（如 Cookie）
@@ -21,7 +23,7 @@ export function get(url, params) {
 export function post(url, params) {
   return new Promise((resolve, reject) => {
     service
-      .post(url, qs.parse(params))
+      .post(url, qs.stringify(params))
       .then((res) => {
         resolve(res);
       })

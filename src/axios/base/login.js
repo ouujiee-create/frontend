@@ -1,5 +1,5 @@
-import { get, post } from "@/axios";
-const prefix = "/base/login";
+import { get } from "@/axios";
+const prefix = "/api";
 export function findTask(params) {
-  return post(`${prefix}/project/findProject`, params);
+  return get(`${prefix}/getTaskDetail`, params);
 }

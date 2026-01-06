@@ -28,8 +28,8 @@
 export default {
   name: "FeatureList",
   methods: {
-    handleClick(name) {
-      this.$router.push({ name: name });
+    async handleClick(name) {
+      await this.$router.push({ name: name });
     },
   },
 };

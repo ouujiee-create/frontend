@@ -2,7 +2,9 @@ export default [
   {
     path: '/',
     name: 'PageHome',
-    component: () => import('@/page/base/homePage'),
+    // component: () => import('@/page/base/homePage'),
+
+    component: () => import('@/page/user/userHome'),
     meta: {
       title: '首页',
       isAuth: true,
