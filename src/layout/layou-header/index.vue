@@ -25,7 +25,7 @@ export default {
   justify-content: center;
   height: 100%;
   width: 100%;
-  background: rgba(31, 80, 227);
+  background: #183282;
 }
 .system-menu-items {
   display: flex;
