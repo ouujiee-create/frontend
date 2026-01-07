@@ -1,6 +1,6 @@
 export default [
   {
-    path: '/studenthome',
+    path: '/StudentHome',
     name: 'StudentHome',
     component: () => import('@/page/user/homePage'),
     meta: {
@@ -10,7 +10,7 @@ export default [
 
   },
     {
-    path: '/userhome',
+    path: '/UserHome',
     name: 'UserHome',
     component: () => import('@/page/user/userHome'),
     meta: {
@@ -18,5 +18,14 @@ export default [
       isAuth: true,
     },
 
+  },
+  {
+    path: '/SelectPage',
+    name: 'SelectPage',
+    component: () => import('@/page/user/selectPage'),
+    meta: {
+      title: '请选择您的操作',
+      isAuth: true,
+    },
   },
 ]

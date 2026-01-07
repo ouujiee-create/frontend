@@ -31,35 +31,41 @@
         </div>
         <div
           class="info-box"
-          style="
-            border-top: 1px solid #837e7e;
-            height: 600px;
-          "
-        >  <el-tabs v-model="activeName" type="card" @tab-click="handleClick" >
-    <el-tab-pane label="个人信息" name="first"><UserInfo></UserInfo></el-tab-pane>
-    <el-tab-pane label="习惯管理" name="second"><HabitInfo></HabitInfo></el-tab-pane>
-    <el-tab-pane label="部门信息" name="third"><RoomInfo></RoomInfo></el-tab-pane>  </el-tabs></div>
+          style="border-top: 1px solid #837e7e; height: 600px"
+        >
+          <el-tabs v-model="activeName" type="card" @tab-click="handleClick">
+            <el-tab-pane label="个人信息" name="first"
+              ><UserInfo></UserInfo
+            ></el-tab-pane>
+            <el-tab-pane label="习惯管理" name="second"
+              ><HabitInfo></HabitInfo
+            ></el-tab-pane>
+            <el-tab-pane label="部门信息" name="third"
+              ><RoomInfo></RoomInfo
+            ></el-tab-pane>
+          </el-tabs>
+        </div>
       </div>
     </div>
   </div>
 </template>
 
 <script>
-  import UserInfo from './user-info';
-  import HabitInfo from './habit-info';
-  import RoomInfo from './room-info';
+import UserInfo from "./user-info";
+import HabitInfo from "./habit-info";
+import RoomInfo from "./room-info";
 export default {
   name: "UserHome",
-    data() {
-      return {
-        activeName: 'first'
-      };
+  data() {
+    return {
+      activeName: "first",
+    };
+  },
+  methods: {
+    handleClick(tab, event) {
+      console.log(tab, event);
     },
-    methods: {
-      handleClick(tab, event) {
-        console.log(tab, event);
-      }
-    },
+  },
   components: {
     UserInfo,
     HabitInfo,
@@ -80,7 +86,7 @@ export default {
   width: 100%;
   margin: 0px;
   padding: 0px;
-  background-color: #ffffff;
+  background-color: #f5f5f5;
 }
 .user-home-content {
   box-sizing: border-box;
@@ -88,13 +94,14 @@ export default {
   width: 100%;
   display: flex;
   justify-content: center;
-  background-color: #ffffff;
+  background-color: #f5f5f5;
   padding-top: 20px;
 }
 .info-container {
   height: 828px;
   width: 998px;
   border: 1px solid #716d6d31;
+  background-color: #ffffff;
 }
 
 .info-box {

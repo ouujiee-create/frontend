@@ -8,7 +8,7 @@
         <i class="el-icon-user" style="font-size: 120px"></i>
         <h2>个人主页</h2>
       </div>
-      <div class="feature-item-title" v-on:click="handleClick('MatchHome')">
+      <div class="feature-item-title" v-on:click="handleClick('SelectPage')">
         <i class="el-icon-monitor" style="font-size: 120px"></i>
         <h2>智能匹配</h2>
       </div>
