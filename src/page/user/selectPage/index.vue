@@ -29,7 +29,9 @@
         </div>
 
         <div class="description">
-          <h3>分配方式说明</h3>
+          <h2>分配方式说明</h2>
+          <hr>
+
           <p>
             <strong>算法分配寝室：</strong
             >基于您的个性化问卷信息，系统将智能匹配最适合您的室友和寝室，帮助您找到生活习惯相似的同学，提高寝室生活质量。
@@ -101,6 +103,10 @@ export default {
   margin: 0 30px;
   padding-top: 30px;
 }
+.select-button:hover {
+  transform: translateY(-5px);
+  background-color: #e3e1e1;
+}
 .button-text {
   padding-top: 20px;
   font-size: 30px;
@@ -108,8 +114,16 @@ export default {
 .description {
   height: 300px;
   width: 850px;
-  margin: 0px;
+  margin: 0 auto;
   padding: 0px;
   background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.description p {
+  font-size: 20px;
+  line-height: 1.5;
+  margin: 20px 0;
+  padding: 0 20px;
 }
 </style>

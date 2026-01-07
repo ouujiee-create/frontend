@@ -28,4 +28,22 @@ export default [
       isAuth: true,
     },
   },
+  {
+    path: '/MapPage',
+    name: 'MapPage',
+    component: () => import('@/page/user/mapPage'),
+    meta: {
+      title: '地图',
+      isAuth: true,
+    },
+  },
+  {
+    path: '/ResultPage',
+    name: 'ResultPage',
+    component: () => import('@/page/user/ResultPage'),
+    meta: {
+      title: '查看结果',
+      isAuth: true,
+    },
+  },
 ]

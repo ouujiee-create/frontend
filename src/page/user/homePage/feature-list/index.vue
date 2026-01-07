@@ -12,11 +12,11 @@
         <i class="el-icon-monitor" style="font-size: 120px"></i>
         <h2>智能匹配</h2>
       </div>
-      <div class="feature-item-title" v-on:click="handleClick('PreviewHome')">
+      <div class="feature-item-title" v-on:click="handleClick('MapPage')">
         <i class="el-icon-guide" style="font-size: 120px"></i>
         <h2>全图预览</h2>
       </div>
-      <div class="feature-item-title" v-on:click="handleClick('PreviewHome')">
+      <div class="feature-item-title" v-on:click="handleClick('ResultPage')">
         <i class="el-icon-search" style="font-size: 120px"></i>
         <h2>查看结果</h2>
       </div>
