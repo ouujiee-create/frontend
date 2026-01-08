@@ -17,12 +17,12 @@
         <h1>方式选择</h1>
 
         <div class="buttons-container">
-          <div class="select-button">
+          <div class="select-button" v-on:click="handleClick('algorithm')">
             <i class="el-icon-monitor" style="font-size: 80px"></i>
             <div class="button-text">算法分配</div>
           </div>
 
-          <div class="select-button">
+          <div class="select-button" v-on:click="handleClick('manual')">
             <i class="el-icon-thumb" style="font-size: 80px"></i>
             <div class="button-text">自主选择</div>
           </div>
@@ -49,6 +49,11 @@
 <script>
 export default {
   name: "SelectPage",
+  methods: {
+    async handleClick(type) {
+      await this.$router.push({ name: type });
+    },
+  },
 };
 </script>
 

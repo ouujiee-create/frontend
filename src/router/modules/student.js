@@ -21,7 +21,7 @@ export default [
   },
   {
     path: '/SelectPage',
-    name: 'SelectPage',
+    name: '选择页面',
     component: () => import('@/page/user/selectPage'),
     meta: {
       title: '请选择您的操作',
@@ -39,8 +39,8 @@ export default [
   },
   {
     path: '/ResultPage',
-    name: 'ResultPage',
-    component: () => import('@/page/user/ResultPage'),
+    name: '结果页面',
+    component: () => import('@/page/user/resultPage'),
     meta: {
       title: '查看结果',
       isAuth: true,

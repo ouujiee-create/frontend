@@ -29,7 +29,8 @@ export default {
   name: "FeatureList",
   methods: {
     async handleClick(name) {
-      await this.$router.push({ name: name });
+      await this.$router.push({ path: name });
+      
     },
   },
 };
