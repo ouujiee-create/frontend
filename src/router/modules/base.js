@@ -4,7 +4,7 @@ export default [
     name: 'PageHome',
     // component: () => import('@/page/base/homePage'),
 
-    component: () => import('@/page/user/selectPage'),
+    component: () => import('@/page/base/loginPage'),
     meta: {
       title: '首页',
       isAuth: true,

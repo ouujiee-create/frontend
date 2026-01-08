@@ -1,4 +1,4 @@
-# code
+# frontend
 
 ## Project setup
 ```

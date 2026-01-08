@@ -52,6 +52,7 @@
 </template>
 
 <script>
+import { login } from "@/axios/base/login";
 export default {
   name: "PageLogin",
   data() {
@@ -63,7 +64,7 @@ export default {
       rules: {
         account: [
           { required: true, message: "请输入账号", trigger: "blur" },
-          { min: 6, max: 12, message: "账号长度为6-12位", trigger: "blur" },
+          { min: 5, max: 12, message: "账号长度为5-12位", trigger: "blur" },
         ],
         password: [
           { required: true, message: "请输入密码", trigger: "blur" },
@@ -82,8 +83,29 @@ export default {
         if (valid) {
           this.loading = true;
           setTimeout(() => {
-            this.loading = false;
-            this.$router.push({ name: "StudentHome" });
+
+            login(this.loginform).then((res) => {
+              if (res.code === 200) {
+                this.$message({
+                  message: "登录成功",
+                  type: "success",
+                });
+                this.loading = false;
+                this.$router.push({ name: "StudentHome" });
+              } else {
+                this.$message({
+                  message: res.msg,
+                  type: "error",
+                });
+                this.loading = false;
+              }
+            }).catch((err) => {
+              this.$message({
+                message: "登录失败"+err,
+                type: "error",
+              });
+              this.loading = false;
+            });
           }, 1000);
         } else {
           console.log("校验失败");
