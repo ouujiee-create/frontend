@@ -18,7 +18,7 @@
           <div class="info-box-left">
             <div class="info-name">
               <span style="font-size: 50px; color: #183282; font-weight: 800"
-                >用户名</span
+                >{{ userInfo.name }}</span
               ><el-tag type="info">未激活</el-tag>
             </div>
           </div>
@@ -59,8 +59,22 @@ export default {
   data() {
     return {
       activeName: "first",
+      userInfo: null,
+
     };
   },
+  created() {
+    this.userInfo = this.$store.getters["user/getUserInfo"];
+    if (!this.userInfo) {
+      console.log("user-home_userInfo不存在");
+      // 如果用户信息不存在，跳转到登录页
+      this.$router.push({ name: "Login" });
+    }
+    else{
+      console.log("user-home_userInfo存在:", this.userInfo);
+    }
+  },
+
   methods: {
     handleClick(tab, event) {
       console.log(tab, event);

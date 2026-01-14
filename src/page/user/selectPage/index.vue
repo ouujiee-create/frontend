@@ -30,7 +30,7 @@
 
         <div class="description">
           <h2>分配方式说明</h2>
-          <hr>
+          <hr />
 
           <p>
             <strong>算法分配寝室：</strong
