@@ -59,7 +59,7 @@ export default {
 
 <style scoped>
 .select-page-container {
-  height: 870px;
+  height: 890px;
   width: 100%;
   border: 1px solid #716d6d31;
 }
